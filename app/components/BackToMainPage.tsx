@@ -3,7 +3,7 @@ import { HiOutlineChevronLeft } from "react-icons/hi";
 
 export function BackToMainPage() {
   return (
-    <Link href="/">
+    <Link href="/" prefetch={false}>
       <HiOutlineChevronLeft className="inline" />
       Back to main page
     </Link>

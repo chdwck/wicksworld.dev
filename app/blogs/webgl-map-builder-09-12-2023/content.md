@@ -18,7 +18,7 @@ example of how to use WebGL with a modern FE framework.
 Lets go.
 
 <figure>
- <img width="100%" height="61" alt="Map Builder Diagram" src="/ktediagram.png" />
+ <img width="100%" height="auto" alt="Map Builder Diagram" src="/ktediagram.png" />
  <figcaption style={{ textAlign: 'center' }}>KTE Map Builder State Management</figcaption>
 </figure>
 

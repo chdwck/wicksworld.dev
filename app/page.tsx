@@ -10,6 +10,7 @@ type ListItem = { text: string; href: string };
 
 const gameItems: ListItem[] = [
   { text: "Kill the Evil (WIP)", href: "/games/kill-the-evil" },
+  // { text: "Sand", href: "/games/sand" },
 ];
 
 const toolItems: ListItem[] = [
@@ -22,15 +23,16 @@ export default function Home() {
       <Header />
       <main className="p-4 max-w-prose mx-auto">
         <section className="flex gap-2">
-          <aside className="flex-grow bg-gradient-to-b to-[#40c9ff] from-[#e81cff] rounded-sm p-1">
+          <aside className="grow bg-linear-to-b to-[#40c9ff] from-[#e81cff] rounded-sm p-1">
             <div className="bg-black p-3">
-              <h2 className="text-xl font-bold text-white">🎮 Games</h2>
+              <h2 className="text-xl font-bold text-white">🎮 Games & Goofs</h2>
               <ul className="list-disc text-white ml-4 flex items-center">
                 {gameItems.map((item) => (
                   <li key={item.href}>
                     <Link
                       href={item.href}
                       className="hover:underline text-white"
+                      prefetch={false}
                     >
                       {item.text}
                     </Link>
@@ -39,7 +41,7 @@ export default function Home() {
               </ul>
             </div>
           </aside>
-          <aside className="flex-grow bg-gradient-to-b to-[#f74c06] from-[#f9bc2c] rounded-sm p-1">
+          <aside className="grow bg-linear-to-b to-[#f74c06] from-[#f9bc2c] rounded-sm p-1">
             <div className="bg-black p-3">
               <h2 className="text-xl font-bold text-white">🛠️ Tools</h2>
               <ul className="list-disc text-white ml-4 flex items-center">
@@ -48,6 +50,7 @@ export default function Home() {
                     <Link
                       href={item.href}
                       className="hover:underline text-white"
+                      prefetch={false}
                     >
                       {item.text}
                     </Link>
