@@ -24,7 +24,7 @@ export default function Excerpt(props: ExcerptProps) {
         )}
       </div>
       <p className="prose-sm dark:prose-invert">{props.description}</p>
-      <Link href={props.href} className="float-right text-indigo-600 hover:underline">Read the blog</Link>
+      <Link href={props.href} className="float-right text-indigo-600 hover:underline" prefetch={false}>Read the blog</Link>
     </article>
   );
 }
